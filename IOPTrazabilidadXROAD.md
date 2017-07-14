@@ -1,0 +1,1 @@
+él registro de referencia de un trámite desde cualquier institución hacia VUN y a partir de cualquier paso del proceso de un trámite utilizando el idglobal de trámite.
